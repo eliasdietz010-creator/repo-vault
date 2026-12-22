@@ -11,6 +11,15 @@ Pfad: D:\Freebuff Vault\Repo-Vault · GitHub: https://github.com/eliasdietz010-c
 - [PROMPTS.md](PROMPTS.md): fertige Prompts zum Kopieren
 - [HOME.md](HOME.md): Startseite und Karte (Obsidian)
 
+## Regeln für alle Projekte
+
+- [Übersicht](start/Regeln/00-Uebersicht.md): vier universelle Regeln und der Firnlicht-Bauprompt als Vorlage
+- [Denkweise](start/Regeln/Denkweise.md): planen, Wissen und Vermutung trennen, klein bauen, ehrlich testen und berichten
+- [Fehlersuche](start/Regeln/Fehlersuche.md): Fehler reproduzieren, Ursachen ordnen, typische 3D-Ursachen, Zeichenhilfe F3
+- [Spielgefühl](start/Regeln/Spielgefuehl.md): Eingabe in 0,1 s, Steuerung, Rückmeldung, Lernkurve, Werte abstimmen
+- [Optik und Leistung](start/Regeln/Optik-und-Leistung.md): Bildaufbau, Schnee und Licht, 16,6-ms-Budget, Qualitätsstufen
+- [Firnlicht-Bauprompt](start/Regeln/Firnlicht-Bauprompt.md): vollständiger Bau-Prompt aus einem anderen Spielprojekt als Vorlage
+
 ## Themen
 
 - [Gras](world/Gras.md): GodotGrass — MultiMesh-Gras, Wind, Clumping, Tile-LOD (Godot 4.3)
@@ -35,6 +44,7 @@ Pfad: D:\Freebuff Vault\Repo-Vault · GitHub: https://github.com/eliasdietz010-c
 - [ozz-animation](extras/ozz-animation.md): C++-Skelettanimation 0.17.0
 - [Terrain3D](extras/Terrain3D.md): Terrain für Godot 4.5+ (nicht Brandung 4.3)
 - [Effekseer](extras/Effekseer.md): Partikel-Editor und Runtime
+- [Ski-Game](extras/Ski-Game.md): eigenes Extra ohne Repo — Ski-Spiel `skigame`, Plan, Regeln, Weltgenerierung, Blender
 
 ## Quellen und Pflege
 

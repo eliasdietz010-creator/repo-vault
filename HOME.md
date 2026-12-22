@@ -12,7 +12,12 @@ tags: [start, uebersicht]
 > - **Karte ansehen:** [Vault-Karte.canvas](start/Vault-Karte.canvas).
 > - **Erster Tag:** [Schnellstart](start/Schnellstart.md).
 
-Gemeinsame Wissensbasis für Godot-Welten, Blender, Shader und Live-Editoren. 18 Repos: 11 Standard, 7 optionale Extras.
+> [!tip] Regeln für alle Projekte
+> - **Vier Regeln:** [Denkweise](start/Regeln/Denkweise.md) · [Fehlersuche](start/Regeln/Fehlersuche.md) · [Spielgefühl](start/Regeln/Spielgefuehl.md) · [Optik und Leistung](start/Regeln/Optik-und-Leistung.md)
+> - **Bau-Prompt als Vorlage:** [Firnlicht-Bauprompt](start/Regeln/Firnlicht-Bauprompt.md) — vollständiger Bau-Prompt aus einem anderen Spielprojekt, übertragbar auf eigene Projekte.
+> - **Übersicht:** [Regeln für alle Projekte](start/Regeln/00-Uebersicht.md)
+
+Gemeinsame Wissensbasis für Godot-Welten, Blender, Shader und Live-Editoren. 18 Repos: 11 Standard, 7 optionale Extras. Dazu ein eigenes Extra ohne Repo: Ski-Game.
 
 ## Themen
 
@@ -42,6 +47,8 @@ Gemeinsame Wissensbasis für Godot-Welten, Blender, Shader und Live-Editoren. 18
 Nur nutzen, wenn die Aufgabe genau dazu passt: [Extras-Übersicht](extras/00-Uebersicht.md)
 
 [WickedEngine](extras/WickedEngine.md) · [Jolt Physics](extras/JoltPhysics.md) · [Material Maker](extras/Material-Maker.md) · [Recast Navigation](extras/Recast-Navigation.md) · [ozz-animation](extras/ozz-animation.md) · [Terrain3D](extras/Terrain3D.md) · [Effekseer](extras/Effekseer.md)
+
+Eigenes Extra (kein Repo): [Ski-Game](extras/Ski-Game.md) — Projektwissen, Regeln und Weltgenerierung für das Ski-Spiel `skigame`.
 
 ## Arbeiten
 

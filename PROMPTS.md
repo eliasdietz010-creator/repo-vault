@@ -10,6 +10,7 @@ Diese Sammlung macht den Vault in jedem KI-Chat nutzbar — mit und ohne Dateizu
 
 - [AGENTS.md](AGENTS.md) — verbindliche Regeln
 - [INDEX.md](INDEX.md) — Wege-Tabelle Aufgabe → Datei
+- **Regeln für alle Projekte:** [start/Regeln/00-Uebersicht.md](start/Regeln/00-Uebersicht.md) — Denkweise, Fehlersuche, Spielgefühl, Optik und Leistung; dazu der [Firnlicht-Bauprompt](start/Regeln/Firnlicht-Bauprompt.md).
 
 ## 1. Universeller Start-Prompt
 
@@ -74,6 +75,7 @@ Jeder Prompt steht im Abschnitt **Prompt** der jeweiligen Themendatei. Einfach �
 | C++-Skelettanimation | [extras/ozz-animation.md → Prompt](extras/ozz-animation.md#prompt) | ozz-animation |
 | Großes Terrain in Godot 4.5+ | [extras/Terrain3D.md → Prompt](extras/Terrain3D.md#prompt) | Terrain3D |
 | Partikel-Editor und Runtime | [extras/Effekseer.md → Prompt](extras/Effekseer.md#prompt) | Effekseer |
+| Ski-Spiel planen und bauen, Weltgenerierung | [extras/Ski-Game.md → Prompt](extras/Ski-Game.md#prompt) | Eigenes Extra (kein Repo) |
 
 ## 4. Prompt: Extras prüfen (wenn der Standardweg nicht reicht)
 
@@ -99,6 +101,7 @@ Zielordner: <world/ | blender/ | shaders/ | godot/ | extras/>
 Pflicht:
 - Themendatei mit Frontmatter, Quelle, Grenzen und Abschnitt "Prompt" schreiben.
 - Quellen-Notiz in quellen/ anlegen oder aktualisieren; quellen/00-Repo-Liste.md und quellen/COMMITS.txt nachziehen.
+- Eigenes Extra ohne Repo: eigen: true setzen, repo, repo_url, commit und lokal auf "–", keine Quellen-Notiz anlegen (Ablauf in start/Pflege.md).
 - Zeile in INDEX.md ergänzen; HOME.md und llms.txt nur, wenn ein neues Thema dazukommt.
 - Nichts erfinden: Werte nur aus dem Repo. Am Ende alle Links prüfen.
 ```
@@ -131,3 +134,16 @@ Du arbeitest mit dem Repo-Vault (Wissensbasis für Godot, Blender, Shader, MCP).
 4. **Grenzen:** nichts erfinden, nichts installieren, bestehende Dateien zuerst lesen.
 5. **Prüfung:** welcher Check das Ergebnis belegt.
 6. **Ausgabe:** kurz und einheitlich (Gemacht, Quelle, Geprüft, Offen).
+
+## 9. Universelle Regeln und großer Bau-Prompt
+
+Diese Regeln gelten für jedes Projekt. Sie stehen in `start/Regeln/` und lassen sich einzeln oder zusammen in einen Prompt schreiben.
+
+| Thema | Datei | Wofür |
+|---|---|---|
+| Denkweise und Arbeitsweise | [Denkweise](start/Regeln/Denkweise.md) | Planen, unterscheiden, was geprüft und was vermutet ist, klein bauen, ehrlich testen und berichten. |
+| Fehlersuche | [Fehlersuche](start/Regeln/Fehlersuche.md) | Fehler reproduzieren, Ursachen ordnen, typische 3D-Ursachen, Zeichenhilfe F3. |
+| Spielgefühl | [Spielgefühl](start/Regeln/Spielgefuehl.md) | Eingabe in 0,1 s beantworten, Steuerung, Rückmeldung, Lernkurve, Werte abstimmen. |
+| Optik und Leistung | [Optik und Leistung](start/Regeln/Optik-und-Leistung.md) | Bildaufbau, Schnee und Licht, 16,6-ms-Budget, Qualitätsstufen. |
+| Firnlicht-Bauprompt | [Firnlicht-Bauprompt](start/Regeln/Firnlicht-Bauprompt.md) | Vollständiger Bau-Prompt aus einem anderen Spielprojekt als Vorlage für eigene Spiele. |
+| Kopiervorlage für alle Regeln | [Übersicht → Prompt](start/Regeln/00-Uebersicht.md#prompt) | Ein Prompt, der die Regeln und bei Bedarf die Bau-Vorlage lädt. |

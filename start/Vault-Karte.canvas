@@ -1,11 +1,12 @@
 {
   "nodes": [
-    {"id": "a000000000000001", "type": "group", "label": "Start & Regeln", "x": 0, "y": 0, "width": 2180, "height": 240, "color": "6"},
+    {"id": "a000000000000001", "type": "group", "label": "Start & Regeln", "x": 0, "y": 0, "width": 2580, "height": 240, "color": "6"},
     {"id": "a000000000000011", "type": "file", "file": "HOME.md", "x": 40, "y": 80, "width": 380, "height": 110},
     {"id": "a000000000000012", "type": "file", "file": "INDEX.md", "x": 465, "y": 80, "width": 380, "height": 110},
     {"id": "a000000000000013", "type": "file", "file": "AGENTS.md", "x": 890, "y": 80, "width": 380, "height": 110},
     {"id": "a000000000000014", "type": "file", "file": "PROMPTS.md", "x": 1315, "y": 80, "width": 380, "height": 110},
     {"id": "a000000000000015", "type": "file", "file": "start/Schnellstart.md", "x": 1740, "y": 80, "width": 380, "height": 110},
+    {"id": "a000000000000016", "type": "file", "file": "start/Regeln/00-Uebersicht.md", "x": 2165, "y": 80, "width": 380, "height": 110},
     {"id": "a000000000000002", "type": "group", "label": "Weltgenerierung", "x": 0, "y": 280, "width": 700, "height": 650, "color": "4"},
     {"id": "a000000000000021", "type": "file", "file": "world/00-Uebersicht.md", "x": 40, "y": 360, "width": 300, "height": 110},
     {"id": "a000000000000022", "type": "file", "file": "world/Gras.md", "x": 360, "y": 360, "width": 300, "height": 110},
@@ -28,8 +29,8 @@
     {"id": "a000000000000005", "type": "group", "label": "Shader & Godot", "x": 740, "y": 700, "width": 700, "height": 260, "color": "5"},
     {"id": "a000000000000051", "type": "file", "file": "shaders/GLSL-Studien.md", "x": 780, "y": 780, "width": 300, "height": 110},
     {"id": "a000000000000052", "type": "file", "file": "godot/Live-Editor.md", "x": 1100, "y": 780, "width": 300, "height": 110},
-    {"id": "a000000000000071", "type": "text", "text": "## So arbeitest du\n\n1. **Regeln lesen:** [[AGENTS]] — nichts erfinden, nichts ohne Auftrag installieren, Quelle nennen, Ergebnis prüfen.\n2. **Weg suchen:** [[INDEX]] — Zeile für die Aufgabe.\n3. **Themendatei lesen** — vollständig, bevor du baust.\n4. **Prompt kopieren** — unten in jeder Themendatei oder in [[PROMPTS]].\n5. **Quelle nennen:** Repo, Dateipfad, Lizenz.\n\nBei Godot immer die Version prüfen: **Brandung = Godot 4.3**. Siehe [[start/Godot-Versionen|Godot-Versionen]].", "x": 740, "y": 1000, "width": 700, "height": 400},
-    {"id": "a000000000000006", "type": "group", "label": "Extras (optional)", "x": 1480, "y": 280, "width": 700, "height": 660, "color": "1"},
+    {"id": "a000000000000071", "type": "text", "text": "## So arbeitest du\n\n1. **Regeln lesen:** [[AGENTS]] — nichts erfinden, nichts ohne Auftrag installieren, Quelle nennen, Ergebnis prüfen.\n2. **Weg suchen:** [[INDEX]] — Zeile für die Aufgabe.\n3. **Themendatei lesen** — vollständig, bevor du baust.\n4. **Prompt kopieren** — unten in jeder Themendatei oder in [[PROMPTS]].\n5. **Quelle nennen:** Repo, Dateipfad, Lizenz.\n6. **Regeln für alle Projekte:** [[start/Regeln/00-Uebersicht|Regeln für alle Projekte]] — Denkweise, Fehlersuche, Spielgefühl, Optik und Leistung, Firnlicht-Bauprompt.\n\nBei Godot immer die Version prüfen: **Brandung = Godot 4.3**. Siehe [[start/Godot-Versionen|Godot-Versionen]].", "x": 740, "y": 1000, "width": 700, "height": 480},
+    {"id": "a000000000000006", "type": "group", "label": "Extras (optional)", "x": 1480, "y": 280, "width": 700, "height": 760, "color": "1"},
     {"id": "a000000000000061", "type": "file", "file": "extras/00-Uebersicht.md", "x": 1520, "y": 360, "width": 300, "height": 110},
     {"id": "a000000000000062", "type": "file", "file": "extras/WickedEngine.md", "x": 1840, "y": 360, "width": 300, "height": 110},
     {"id": "a000000000000063", "type": "file", "file": "extras/JoltPhysics.md", "x": 1520, "y": 490, "width": 300, "height": 110},
@@ -38,7 +39,8 @@
     {"id": "a000000000000066", "type": "file", "file": "extras/ozz-animation.md", "x": 1840, "y": 620, "width": 300, "height": 110},
     {"id": "a000000000000067", "type": "file", "file": "extras/Terrain3D.md", "x": 1520, "y": 750, "width": 300, "height": 110},
     {"id": "a000000000000068", "type": "file", "file": "extras/Effekseer.md", "x": 1840, "y": 750, "width": 300, "height": 110},
-    {"id": "a000000000000072", "type": "text", "text": "## Auf einen Blick\n\n- **18 Repos:** 11 Standard, 7 optionale Extras\n- **Prompts:** 19 Themen-Prompts (12 Standard, 7 Extras), dazu der Extras-Prüf-Prompt und die Vorlage\n- **Quellcode:** lokal unter `repos/<Name>/` (nicht auf GitHub)\n- **GitHub:** https://github.com/eliasdietz010-creator/repo-vault\n- **Lokal:** `D:\\Freebuff Vault\\Repo-Vault`\n\n> [!warning] Extras nur lesen und nennen, wenn die Aufgabe genau dazu passt.\n\nPrüfen: `python start/pruefen.py`", "x": 1480, "y": 980, "width": 700, "height": 420}
+    {"id": "a000000000000069", "type": "file", "file": "extras/Ski-Game.md", "x": 1520, "y": 880, "width": 300, "height": 110},
+    {"id": "a000000000000072", "type": "text", "text": "## Auf einen Blick\n\n- **18 Repos:** 11 Standard, 7 optionale Extras\n- **Eigenes Extra:** Ski-Game (Projektwissen, kein Repo)\n- **Regeln für alle Projekte:** start/Regeln/ (Denkweise, Fehlersuche, Spielgefühl, Optik und Leistung) + Firnlicht-Bauprompt\n- **Prompts:** 20 Themen-Prompts (12 Standard, 7 Extra-Repos, 1 eigenes Extra), dazu der Extras-Prüf-Prompt und die Vorlage\n- **Quellcode:** lokal unter `repos/<Name>/` (nicht auf GitHub)\n- **GitHub:** https://github.com/eliasdietz010-creator/repo-vault\n- **Lokal:** `D:\\Freebuff Vault\\Repo-Vault`\n\n> [!warning] Extras nur lesen und nennen, wenn die Aufgabe genau dazu passt.\n\nPrüfen: `python start/pruefen.py`", "x": 1480, "y": 1080, "width": 700, "height": 420}
   ],
   "edges": []
 }

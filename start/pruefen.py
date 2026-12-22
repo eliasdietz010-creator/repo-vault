@@ -54,13 +54,15 @@ REQUIRED = [
     'start/Schnellstart.md', 'start/Arbeitsweise.md', 'start/Godot-Versionen.md',
     'start/Quellen-und-Lizenzen.md', 'start/Pflege.md', 'start/Vorlagen/Thema.md',
     'start/Vault-Karte.canvas', 'start/pruefen.py',
+    'start/Regeln/00-Uebersicht.md', 'start/Regeln/Denkweise.md', 'start/Regeln/Fehlersuche.md',
+    'start/Regeln/Spielgefuehl.md', 'start/Regeln/Optik-und-Leistung.md', 'start/Regeln/Firnlicht-Bauprompt.md',
     'world/00-Uebersicht.md', 'world/Gras.md', 'world/Baeume.md', 'world/Ozean.md',
     'world/Wolken.md', 'world/Fluesse.md', 'world/Streuen.md', 'world/Physik.md',
     'blender/00-Uebersicht.md', 'blender/Form-und-Zusammenhalt.md', 'blender/Skill-Paket.md',
     'blender/MifBlender.md', 'shaders/GLSL-Studien.md', 'godot/Live-Editor.md',
     'extras/00-Uebersicht.md', 'extras/WickedEngine.md', 'extras/JoltPhysics.md',
     'extras/Material-Maker.md', 'extras/Recast-Navigation.md', 'extras/ozz-animation.md',
-    'extras/Terrain3D.md', 'extras/Effekseer.md',
+    'extras/Terrain3D.md', 'extras/Effekseer.md', 'extras/Ski-Game.md',
     'quellen/00-Repo-Liste.md', 'quellen/COMMITS.txt',
     '.obsidian/app.json', '.obsidian/appearance.json', '.obsidian/core-plugins.json',
     '.obsidian/graph.json', '.obsidian/templates.json', '.obsidian/bookmarks.json',
@@ -187,11 +189,22 @@ for rel in md_files:
     typ = fm.get('typ', '')
     if typ in ('thema', 'extra'):
         topic_files.append(rel)
-        for k in ('repo', 'repo_url', 'commit', 'stand', 'lizenz', 'lokal'):
-            if not fm.get(k) or fm.get(k) in ('""', "''"):
-                err('Frontmatter-Feld %s fehlt: %s' % (k, rel))
-        if not re.match(r'^"[0-9a-f]{6,}"$', fm.get('commit', '')):
-            err('commit muss in Anfuehrungszeichen stehen: ' + rel)
+        eigen = fm.get('eigen') == 'true'
+        if eigen and typ != 'extra':
+            err('eigen: true ist nur bei typ: extra erlaubt: ' + rel)
+        if eigen:
+            for k in ('stand', 'lizenz', 'lokal', 'godot'):
+                if not fm.get(k) or fm.get(k) in ('""', "''"):
+                    err('Frontmatter-Feld %s fehlt: %s' % (k, rel))
+            for k in ('repo', 'repo_url', 'commit', 'lokal'):
+                if fm.get(k, '').strip('"') != '\u2013':
+                    err('eigenes Extra ohne Repo braucht %s: "\u2013": %s' % (k, rel))
+        else:
+            for k in ('repo', 'repo_url', 'commit', 'stand', 'lizenz', 'lokal'):
+                if not fm.get(k) or fm.get(k) in ('""', "''"):
+                    err('Frontmatter-Feld %s fehlt: %s' % (k, rel))
+            if not re.match(r'^"[0-9a-f]{6,}"$', fm.get('commit', '')):
+                err('commit muss in Anfuehrungszeichen stehen: ' + rel)
         if typ == 'extra' and fm.get('extra') != 'true':
             err('extra: true fehlt bei Extra-Thema: ' + rel)
         check_prompt(rel, body, True)
@@ -235,6 +248,8 @@ for rel in source_files:
 
 for rel in topic_files:
     fm = fm_by_rel[rel]
+    if fm.get('eigen') == 'true':
+        continue
     repo = unq(fm.get('repo'))
     commit = unq(fm.get('commit'))
     stand = unq(fm.get('stand'))

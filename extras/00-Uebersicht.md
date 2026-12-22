@@ -1,13 +1,13 @@
 ---
 typ: uebersicht
-titel: Extras — optionale Zusatz-Repos
+titel: Extras — optionale Zusatz-Repos und eigenes Extra
 tags: [extras, uebersicht]
 aliases: [Extras]
 ---
 
-# Extras — optionale Zusatz-Repos
+# Extras — optionale Zusatz-Repos und eigenes Extra
 
-Sieben zusätzliche Repos liegen als Quellcode unter `repos/`. Sie sind **kein Standard**: Der normale Weg läuft über die Themen in `world/`, `blender/`, `shaders/` und `godot/`.
+Sieben zusätzliche Repos liegen als Quellcode unter `repos/`. Sie sind **kein Standard**: Der normale Weg läuft über die Themen in `world/`, `blender/`, `shaders/` und `godot/`. Dazu kommt ein eigenes Extra ohne Repo: [Ski-Game](Ski-Game.md) — Projektwissen für das Ski-Spiel `skigame`.
 
 ## Regeln
 
@@ -29,6 +29,14 @@ Sieben zusätzliche Repos liegen als Quellcode unter `repos/`. Sie sind **kein S
 | TokisanGames/Terrain3D | Terrain-Add-on für Godot 4 (Release 1.1.0) | [Terrain3D](Terrain3D.md) | ein Godot-4.5+-Projekt ein großes bemaltes Terrain braucht | Brandung (Godot 4.3) oder kleine handgebaute Flächen |
 | effekseer/Effekseer | Partikel-Editor und Runtime | [Effekseer](Effekseer.md) | Effekte in Effekseer gebaut oder ein Partikel-Editor gebraucht wird | Godots GPUParticles3D reicht |
 
+## Eigenes Extra (ohne Repo)
+
+Ein eigenes Extra ist eine Wissensnotiz zum eigenen Projekt statt eines fremden Repos. Es liegt in `extras/`, hat keinen Klon und keine Quellen-Notiz (`eigen: true` im Frontmatter).
+
+| Extra | Thema | Datei | Wirklich sinnvoll, wenn … | Nicht nötig, wenn … |
+|---|---|---|---|---|
+| skigame | Ski-Spiel für PC: Plan, Regeln, Weltgenerierung, Blender-Werkstatt | [Ski-Game](Ski-Game.md) | du am Ski-Spiel `skigame` planst oder baust oder eine Vorlage für eine offene Bergwelt mit Low-Poly ohne Texturen brauchst | du eine allgemeine Godot-, Blender- oder Shader-Aufgabe hast, die eine Standard-Themendatei abdeckt |
+
 ## Godot-Versionen der Extras
 
 - **Terrain3D:** Godot 4.5–4.8+ (Release 1.1.0) — **nicht** Brandung 4.3.
@@ -36,6 +44,7 @@ Sieben zusätzliche Repos liegen als Quellcode unter `repos/`. Sie sind **kein S
 - **Jolt:** in Godot 4.4 experimentell, ab 4.6 Standard für neue 3D-Projekte; Brandung 4.3 hat kein eingebautes Jolt.
 - **Material Maker:** eigenständige App auf Godot 4.7, kein Add-on.
 - **WickedEngine, Recast, ozz:** C++-Bibliotheken, keine Godot-Add-ons.
+- **Ski-Game (eigenes Extra):** eigenes Projekt, Godot 4.3 und Blender 5.3 — kein Repo und kein Add-on.
 
 Übersicht aller Versionen: [Godot-Versionen](../start/Godot-Versionen.md).
 

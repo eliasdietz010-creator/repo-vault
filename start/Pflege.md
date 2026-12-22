@@ -43,6 +43,7 @@ lizenz: MIT
 godot: "4.3"          # Godot-Version oder "–" / "Blender 3.6–5.3"
 version: 1.0.0        # optional: Add-on-/Tool-Version
 extra: false          # true bei Extras
+eigen: false          # true nur bei eigenem Extra ohne Repo; dann repo, repo_url, commit, lokal = "–"
 lokal: repos/Name     # Klon-Pfad; "–" wenn nicht geklont
 thema: world/Gras.md  # nur bei quelle: Pfad zur Themendatei
 tags: [welt, gras, godot]
@@ -67,6 +68,15 @@ Regeln:
 7. **Prompt** — Kopiervorlage mit dem Muster: Vault lesen → Aufgabe → Grenzen → Ergebnis
 
 Links immer relativ als Markdown-Link schreiben (`[Gras](../world/Gras.md)`), nicht als Wikilink — so funktionieren sie in Obsidian **und** auf GitHub.
+
+## Eigenes Extra ohne Repo
+
+Ein eigenes Extra ist eine Wissensnotiz zum eigenen Projekt, kein fremdes Repo. Es hat weder Klon noch Quellen-Notiz.
+
+1. **Themendatei:** Datei in `extras/` anlegen, z. B. `extras/Ski-Game.md`. Frontmatter mit `typ: extra`, `extra: true`, `eigen: true`, `stand`, `lizenz` (z. B. „Eigenarbeit“), `godot`, `lokal: "–"`; `repo`, `repo_url` und `commit` stehen als `"–"` darin.
+2. **Inhalt:** Was das Projekt ist, gesetzte Regeln und Zahlen, was andere Modelle übernehmen können, Grenzen, Quellen (z. B. Freebuff-Artefakte) und ein Abschnitt „Prompt“ mit Kopiervorlage.
+3. **Verlinken:** Zeile in [INDEX.md](../INDEX.md) (Tabelle Extras), Eintrag in [extras/00-Uebersicht.md](../extras/00-Uebersicht.md), Link in [HOME.md](../HOME.md), [llms.txt](../llms.txt) und [PROMPTS.md](../PROMPTS.md). Bei Bedarf Node in [Vault-Karte.canvas](Vault-Karte.canvas).
+4. **Prüfen:** `python start/pruefen.py`. Bei `eigen: true` überspringt das Skript die Quellen- und Klon-Prüfung.
 
 ## Neues Repo ohne neues Thema
 
@@ -93,7 +103,7 @@ Links immer relativ als Markdown-Link schreiben (`[Gras](../world/Gras.md)`), ni
 - `.obsidian/workspace.json` ist persönlich und wird nicht zu Git hochgeladen. Alles andere in `.obsidian/` gehört ins Repo.
 - Kern-Plugins: Datei-Explorer, Suche, Graph, Backlinks, Canvas, Lesezeichen, Vorlagen, Gliederung.
 - **Community-Plugin Galaxy View** (eigenes Canvas-Plugin für diesen Vault, Plugin-ID `galaxy-view`, Version 1.0.0): liegt lokal unter `.obsidian/plugins/galaxy-view/` und ist in `.obsidian/community-plugins.json` aktiviert. Öffnen über das Orbit-Symbol in der linken Leiste oder den Befehl „Galaxy View öffnen“. Die Plugin-Dateien sind in `.gitignore` und nicht auf GitHub.
-  - **Ansicht:** leuchtende Spiralgalaxie mit 8 beschrifteten Clustern: START (Gold; Wurzel, `start/`, Vault-Karte), BLENDER (Orange), SHADER (Violett), GODOT (Blau), EXTRAS (Pink), WELT (Grün), QUELLEN (Cyan) und REPOS (helles Außenband, 406 Notizen). Mit REPOS zeigt das HUD 463 Notizen, ohne REPOS 57 Notizen in 7 Clustern.
+  - **Ansicht:** leuchtende Spiralgalaxie mit 8 beschrifteten Clustern: START (Gold; Wurzel, `start/`, Vault-Karte), BLENDER (Orange), SHADER (Violett), GODOT (Blau), EXTRAS (Pink), WELT (Grün), QUELLEN (Cyan) und REPOS (helles Außenband, 406 Notizen). Mit REPOS zeigt das HUD 470 Notizen, ohne REPOS 64 Notizen in 7 Clustern.
   - **Farben:** Die 7 Ordner-Cluster nutzen dieselbe Palette wie die Farbgruppen in `.obsidian/graph.json`; REPOS ist hellblau.
   - **Bedienung:** Cluster-Label anklicken zoomt heran und öffnet die Notizliste. Stern anklicken öffnet die Notiz in einem wiederverwendeten Tab. Über einem Stern zeigt der Tooltip Titel, Dateityp, Cluster und Pfad; seine Verbindungen leuchten als Linien auf. Ziehen mit der **linken** Maustaste dreht die Galaxie in 3D: waagerecht um die Mitte, senkrecht bis zur vollen 180°-Drehung auf die Rückseite. Ziehen mit der **rechten** Maustaste (oder Mitteltaste) verschiebt die ganze Karte, das Mausrad zoomt auf den Punkt unter dem Zeiger. Jeder Stern, Staub, jede Wolke und jedes Label liegt in 3D mit Tiefe; die Galaxie ist eine dicke Scheibe mit Perspektive (vorne größer und heller, hinten kleiner und dunkler). Beim Zoomen erscheint am nächsten Stern ein Auswahl-Ring; daneben öffnet sich eine Vorschau-Karte mit Dateityp (Textdatei/Markdown oder Canvas), Titel, Textauszug der Notiz, Cluster und Pfad; bei Clustern die Notizliste, sonst die Zoomstufe. Die Karte hält Abstand zu HUD und Bedienhinweis. Sie bleibt 2,8 Sekunden lesbar und verschwindet beim nächsten Klick. Doppelklick, `Esc` oder `Pos1` setzen Zoom, Verschiebung und Drehung zurück.
   - **Einstellungen:** REPOS ein- oder ausblenden, Rotation an/aus, Rotationstempo (Regler) und Bedienhinweis. Sie liegen in `.obsidian/plugins/galaxy-view/data.json` (nicht auf GitHub).

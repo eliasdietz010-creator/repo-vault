@@ -4,7 +4,7 @@ Gemeinsame Wissensbasis für Menschen und KI-Agenten: Godot-Welten, Blender, Sha
 
 - **GitHub:** https://github.com/eliasdietz010-creator/repo-vault
 - **Lokal:** `D:\Freebuff Vault\Repo-Vault` (gleichzeitig Obsidian-Vault)
-- **Stand:** 20.12.2026 · 18 Repos (11 Standard, 7 Extras)
+- **Stand:** 22.12.2026 · 18 Repos (11 Standard, 7 Extras) · 1 eigenes Extra (Ski-Game) · universelle Regeln + Firnlicht-Bauprompt
 
 ## In 30 Sekunden
 
@@ -14,6 +14,7 @@ Gemeinsame Wissensbasis für Menschen und KI-Agenten: Godot-Welten, Blender, Sha
 | KI-Agent | [AGENTS.md](AGENTS.md) lesen (Regeln), dann [INDEX.md](INDEX.md) (Wege-Tabelle) |
 | Schnell starten | [PROMPTS.md](PROMPTS.md) — fertige Prompts zum Kopieren |
 | Neues Thema anlegen | [start/Pflege.md](start/Pflege.md) |
+| Regeln für alle Projekte | [start/Regeln/00-Uebersicht.md](start/Regeln/00-Uebersicht.md) — Denkweise, Fehlersuche, Spielgefühl, Optik und Leistung, Firnlicht-Bauprompt |
 
 ## Aufbau
 
@@ -25,11 +26,12 @@ Gemeinsame Wissensbasis für Menschen und KI-Agenten: Godot-Welten, Blender, Sha
 | `PROMPTS.md` | Universelle Prompts und Übersicht aller Themen-Prompts |
 | `CLAUDE.md`, `GEMINI.md`, `SKILL.md`, `.cursor/`, `.github/`, `.clinerules`, `.windsurfrules`, `llms.txt` | Kurze Verweise auf `AGENTS.md` und `INDEX.md` für die jeweilige KI |
 | `start/` | Schnellstart, Arbeitsweise, Godot-Versionen, Quellen und Lizenzen, Pflege, Vault-Karte, Vorlage |
+| `start/Regeln/` | Universelle Regeln für alle Projekte und der Firnlicht-Bauprompt als Vorlage |
 | `world/` | Gras, Bäume, Ozean, Wolken, Flüsse, Streuen, Physik |
 | `blender/` | Form und Zusammenhalt, 95-Skill-Paket, MifBlender |
 | `shaders/` | GLSL-Studien als Vorlage |
 | `godot/` | Godot-Editor live steuern (MCP) |
-| `extras/` | 7 optionale Zusatz-Repos — nur bei passender Aufgabe |
+| `extras/` | 7 optionale Zusatz-Repos und 1 eigenes Extra (Ski-Game) — nur bei passender Aufgabe |
 | `quellen/` | Repo-Liste mit Commits und Lizenzen, je Repo eine kurze Quellen-Notiz, `COMMITS.txt` |
 | `repos/` | Lokale Klone der 18 Repos (nicht auf GitHub, siehe unten) |
 

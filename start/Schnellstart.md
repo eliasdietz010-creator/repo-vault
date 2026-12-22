@@ -43,6 +43,9 @@ Der Repo-Vault ist ein Ordner mit Anleitungen, Regeln und 18 geklonten Repos. Er
 | KI in Blender oder Godot steuern | [blender/MifBlender.md](../blender/MifBlender.md) · [godot/Live-Editor.md](../godot/Live-Editor.md) |
 | Shader- und Materialideen | [shaders/GLSL-Studien.md](../shaders/GLSL-Studien.md) |
 | Optionale Extras (C++-Engine, Terrain, Partikel …) | [extras/00-Uebersicht.md](../extras/00-Uebersicht.md) |
+| Ski-Spiel skigame: Plan, Regeln, Weltgenerierung | [extras/Ski-Game.md](../extras/Ski-Game.md) |
+| Regeln für alle Projekte (Denkweise, Fehlersuche, Spielgefühl, Optik, Leistung) | [start/Regeln/00-Uebersicht.md](Regeln/00-Uebersicht.md) |
+| Großer Bau-Prompt als Vorlage (Firnlicht) | [start/Regeln/Firnlicht-Bauprompt.md](Regeln/Firnlicht-Bauprompt.md) |
 | Nachschlagen, welches Repo welchen Commit hat | [quellen/00-Repo-Liste.md](../quellen/00-Repo-Liste.md) |
 | Ein neues Thema aufnehmen | [start/Pflege.md](Pflege.md) |
 

@@ -17,6 +17,18 @@ GitHub: https://github.com/eliasdietz010-creator/repo-vault
 4. Nur Namen, Werte, Pfade und Grenzen aus dieser Datei, der Themendatei oder dem Repo unter `repos/<Name>/` verwenden.
 5. Fertige Prompts: [PROMPTS.md](PROMPTS.md). Neues Thema: [start/Pflege.md](start/Pflege.md).
 
+## Regeln für alle Projekte (universell)
+
+Diese Regeln gelten für jedes Projekt, nicht nur für ein bestimmtes. Übersicht: [start/Regeln/00-Uebersicht.md](start/Regeln/00-Uebersicht.md).
+
+| Aufgabe | Datei |
+|---|---|
+| Vor dem Coden planen, Wissen und Vermutung trennen, ehrlich testen und berichten | [start/Regeln/Denkweise.md](start/Regeln/Denkweise.md) |
+| Fehler reproduzieren und Ursachen finden (inkl. typischer 3D-Ursachen) | [start/Regeln/Fehlersuche.md](start/Regeln/Fehlersuche.md) |
+| Steuerung, Rückmeldung und Lernkurve stimmig machen | [start/Regeln/Spielgefuehl.md](start/Regeln/Spielgefuehl.md) |
+| Bildaufbau, Licht, 16,6-ms-Budget und Qualitätsstufen | [start/Regeln/Optik-und-Leistung.md](start/Regeln/Optik-und-Leistung.md) |
+| Vollständigen Bau-Prompt für ein eigenes Spiel schreiben (Vorlage) | [start/Regeln/Firnlicht-Bauprompt.md](start/Regeln/Firnlicht-Bauprompt.md) |
+
 ## Themen (Standard)
 
 | Aufgabe | Datei | Repo · Version |
@@ -38,7 +50,7 @@ GitHub: https://github.com/eliasdietz010-creator/repo-vault
 
 ## Extras (optional)
 
-Diese sieben Repos sind Zusatzmaterial. Sie sind **kein Standard** und werden nur gelesen und genannt, wenn die Aufgabe genau dazu passt. Sonst den normalen Weg oben nehmen. Übersicht: [extras/00-Uebersicht.md](extras/00-Uebersicht.md).
+Diese sieben Repos sind Zusatzmaterial. Sie sind **kein Standard** und werden nur gelesen und genannt, wenn die Aufgabe genau dazu passt. Sonst den normalen Weg oben nehmen. Übersicht: [extras/00-Uebersicht.md](extras/00-Uebersicht.md). Dazu kommt ein eigenes Extra ohne Repo: [Ski-Game](extras/Ski-Game.md).
 
 | Aufgabe | Datei | Repo |
 |---|---|---|
@@ -49,6 +61,7 @@ Diese sieben Repos sind Zusatzmaterial. Sie sind **kein Standard** und werden nu
 | C++-Skelettanimation, Blending, Root Motion, IK | [extras/ozz-animation.md](extras/ozz-animation.md) | ozz-animation 0.17.0 |
 | Großes bemaltes Terrain in Godot 4.5+ | [extras/Terrain3D.md](extras/Terrain3D.md) | Terrain3D |
 | Partikel-Editor und Partikel-Runtime | [extras/Effekseer.md](extras/Effekseer.md) | Effekseer |
+| Ski-Spiel für PC planen und bauen, Weltgenerierung, Low-Poly-Regeln | [extras/Ski-Game.md](extras/Ski-Game.md) | Eigenes Projektwissen `skigame` (kein Repo) |
 
 ## Start, Quellen, Pflege
 
@@ -65,12 +78,12 @@ Diese sieben Repos sind Zusatzmaterial. Sie sind **kein Standard** und werden nu
 
 ## Ordner
 
-- `start/` — Einstieg, Regeln, Versionen, Pflege, Vorlage, Vault-Karte.
+- `start/` — Einstieg, Regeln, Versionen, Pflege, Vorlage, Vault-Karte; universelle Regeln und Bau-Prompt in `start/Regeln/`.
 - `world/` — Weltgenerierung: Gras, Bäume, Ozean, Wolken, Flüsse, Streuen, Physik.
 - `blender/` — Blender: Form und Zusammenhalt, Skill-Paket, MifBlender.
 - `shaders/` — GLSL-Studien als Vorlage.
 - `godot/` — Godot-Editor live steuern.
-- `extras/` — optionale Zusatz-Repos (nur bei Bedarf).
+- `extras/` — optionale Zusatz-Repos und eigenes Extra Ski-Game (nur bei Bedarf).
 - `quellen/` — Repo-Liste, Commits, Lizenzen, Notiz je Repo.
 - `repos/` — lokale Klone aller 18 Repos (nicht auf GitHub). Namen, Commits und Lizenzen in [quellen/00-Repo-Liste.md](quellen/00-Repo-Liste.md).
 

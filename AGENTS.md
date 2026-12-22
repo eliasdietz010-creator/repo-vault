@@ -9,7 +9,7 @@ Dieser Ordner ist der **Repo-Vault**: eine gemeinsame Wissensbasis für Godot-We
 ## In 5 Schritten arbeiten
 
 1. **Regeln lesen** — diese Datei.
-2. **Weg suchen** — [INDEX.md](INDEX.md): Zeile für die Aufgabe.
+2. **Weg suchen** — [INDEX.md](INDEX.md): Zeile für die Aufgabe. Für Bau- und Spielaufgaben in allen Projekten zuerst die universellen [Regeln](start/Regeln/00-Uebersicht.md) lesen.
 3. **Themendatei lesen** — vollständig, bevor du baust, installierst oder etwas behauptest.
 4. **Quelle prüfen** — bei Bedarf die genannte Datei im Klon unter `repos/<Name>/` lesen.
 5. **Umsetzen, prüfen, melden** — im Zielprojekt die echte Datei ändern, Ergebnis prüfen, Quelle nennen.
@@ -43,19 +43,21 @@ Am Ende jeder Aufgabe:
 | [INDEX.md](INDEX.md) | Wege-Tabelle Aufgabe → Datei |
 | [PROMPTS.md](PROMPTS.md) | fertige Prompts, universell und je Thema |
 | `start/` | Schnellstart, Arbeitsweise, Godot-Versionen, Quellen, Pflege, Vorlage, Vault-Karte |
+| `start/Regeln/` | universelle Regeln für alle Projekte (Denkweise, Fehlersuche, Spielgefühl, Optik und Leistung) und Firnlicht-Bauprompt |
 | `world/` | Gras, Bäume, Ozean, Wolken, Flüsse, Streuen, Physik |
 | `blender/` | Form und Zusammenhalt, Skill-Paket, MifBlender |
 | `shaders/` | GLSL-Studien |
 | `godot/` | Godot-Editor live (MCP) |
-| `extras/` | optionale Zusatz-Repos |
+| `extras/` | optionale Zusatz-Repos und eigenes Extra (Ski-Game) |
 | `quellen/` | Repo-Liste, Commits, Lizenzen, Notiz je Repo |
 | `repos/` | lokale Klone (nicht auf GitHub) |
 
 ## Pflege
 
 - Neue Themen: Datei in den passenden Ordner (`world/`, `blender/`, `shaders/`, `godot/`, `extras/`), Zeile in [INDEX.md](INDEX.md), Notiz in `quellen/`, Prompt in die Datei. Vorlage: [start/Vorlagen/Thema.md](start/Vorlagen/Thema.md). Ablauf: [start/Pflege.md](start/Pflege.md).
+- Eigene Extras ohne Repo: Datei in `extras/` mit `eigen: true`; sie brauchen keine Quellen-Notiz und keinen Klon. Ablauf: [start/Pflege.md](start/Pflege.md).
 - Keine neuen Einzel-Skills. Der Vault ist der eine Skill; `INDEX.md` ist die Wege-Tabelle.
-- Jede Themendatei hat YAML-Frontmatter, relative Markdown-Links, Quellenangabe und einen Abschnitt `## Prompt`.
+- Jede Themendatei hat YAML-Frontmatter, relative Markdown-Links, Quellenangabe und einen Abschnitt `## Prompt`. Eigene Extras ohne Repo (`eigen: true`) haben keine Quellen-Notiz und nennen ihre Quellen in der Datei.
 
 ## Quick rules (English)
 

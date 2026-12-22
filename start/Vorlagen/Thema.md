@@ -9,6 +9,7 @@ lizenz: MIT
 godot: "4.x"
 version: ""
 extra: false
+eigen: false          # true nur bei eigenem Extra ohne Repo (dann repo, repo_url, commit, lokal = "–")
 lokal: repos/Name
 tags: [thema]
 aliases: []
